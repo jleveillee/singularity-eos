@@ -17,3 +17,5 @@ goldfiles.tar.gz
 .aider*
 CMakeCache.txt
 CMakeFiles
+# Local build artifacts
+build-aazbar-v2/

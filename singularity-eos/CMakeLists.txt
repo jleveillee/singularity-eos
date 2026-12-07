@@ -68,6 +68,8 @@ register_headers(
     eos/variant_utils.hpp
     eos/eos_carnahan_starling.hpp
     eos/eos_electrons.hpp
+    eos/eos_aa_zbar.hpp
+    eos/eos_aa_zbar.hpp
 )
 
 if (SINGULARITY_BUILD_CLOSURE)

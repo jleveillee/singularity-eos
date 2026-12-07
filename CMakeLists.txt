@@ -725,3 +725,15 @@ endif()
 
 # clang format
 include(cmake/Format.cmake)
+
+# AI-assisted AAZbar standalone development test.
+if(SINGULARITY_USE_SPINER_WITH_HDF5)
+
+  add_executable(test_aa_zbar test/test_aa_zbar.cpp)
+
+  target_link_libraries(
+    test_aa_zbar
+    PRIVATE singularity-eos::singularity-eos
+  )
+
+endif()
